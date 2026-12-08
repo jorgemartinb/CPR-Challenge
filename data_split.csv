@@ -1,0 +1,1009 @@
+video_id,take,view,class_id,class_name,e01_overlap_hands,e02_clenching_hands,e03_single_hand,e04_bending_arms,e05_tilting_arms,e06_jump_pressing,e07_squatting,e08_standing,e09_wrong_position,e10_insufficient_pressing,e11_slow_frequency,e12_excessive_pressing,e13_random_position_pressing,split
+CPR_Dataset_S0__C00_S0__r00__ch0,CPR_Dataset_S0/C00_S0/r00,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r00__ch1,CPR_Dataset_S0/C00_S0/r00,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r00__ch2,CPR_Dataset_S0/C00_S0/r00,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r03__ch0,CPR_Dataset_S0/C00_S0/r03,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r03__ch1,CPR_Dataset_S0/C00_S0/r03,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r03__ch2,CPR_Dataset_S0/C00_S0/r03,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r04__ch0,CPR_Dataset_S0/C00_S0/r04,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r04__ch1,CPR_Dataset_S0/C00_S0/r04,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r04__ch2,CPR_Dataset_S0/C00_S0/r04,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r05__ch0,CPR_Dataset_S0/C00_S0/r05,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r05__ch1,CPR_Dataset_S0/C00_S0/r05,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r05__ch2,CPR_Dataset_S0/C00_S0/r05,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r06__ch0,CPR_Dataset_S0/C00_S0/r06,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r06__ch1,CPR_Dataset_S0/C00_S0/r06,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r06__ch2,CPR_Dataset_S0/C00_S0/r06,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r08__ch0,CPR_Dataset_S0/C00_S0/r08,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r08__ch1,CPR_Dataset_S0/C00_S0/r08,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r08__ch2,CPR_Dataset_S0/C00_S0/r08,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r09__ch0,CPR_Dataset_S0/C00_S0/r09,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r09__ch1,CPR_Dataset_S0/C00_S0/r09,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r09__ch2,CPR_Dataset_S0/C00_S0/r09,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r10__ch0,CPR_Dataset_S0/C00_S0/r10,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r10__ch1,CPR_Dataset_S0/C00_S0/r10,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C00_S0__r10__ch2,CPR_Dataset_S0/C00_S0/r10,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r00__ch0,CPR_Dataset_S0/C01_S0/r00,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r00__ch1,CPR_Dataset_S0/C01_S0/r00,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r00__ch2,CPR_Dataset_S0/C01_S0/r00,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r01__ch0,CPR_Dataset_S0/C01_S0/r01,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r01__ch1,CPR_Dataset_S0/C01_S0/r01,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r01__ch2,CPR_Dataset_S0/C01_S0/r01,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r03__ch0,CPR_Dataset_S0/C01_S0/r03,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r03__ch1,CPR_Dataset_S0/C01_S0/r03,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r03__ch2,CPR_Dataset_S0/C01_S0/r03,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r04__ch0,CPR_Dataset_S0/C01_S0/r04,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r04__ch1,CPR_Dataset_S0/C01_S0/r04,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r04__ch2,CPR_Dataset_S0/C01_S0/r04,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r05__ch0,CPR_Dataset_S0/C01_S0/r05,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r05__ch1,CPR_Dataset_S0/C01_S0/r05,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r05__ch2,CPR_Dataset_S0/C01_S0/r05,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r06__ch0,CPR_Dataset_S0/C01_S0/r06,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r06__ch1,CPR_Dataset_S0/C01_S0/r06,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r06__ch2,CPR_Dataset_S0/C01_S0/r06,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r07__ch0,CPR_Dataset_S0/C01_S0/r07,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r07__ch1,CPR_Dataset_S0/C01_S0/r07,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r07__ch2,CPR_Dataset_S0/C01_S0/r07,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r08__ch0,CPR_Dataset_S0/C01_S0/r08,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r08__ch1,CPR_Dataset_S0/C01_S0/r08,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r08__ch2,CPR_Dataset_S0/C01_S0/r08,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r09__ch0,CPR_Dataset_S0/C01_S0/r09,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r09__ch1,CPR_Dataset_S0/C01_S0/r09,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r09__ch2,CPR_Dataset_S0/C01_S0/r09,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r10__ch0,CPR_Dataset_S0/C01_S0/r10,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r10__ch1,CPR_Dataset_S0/C01_S0/r10,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C01_S0__r10__ch2,CPR_Dataset_S0/C01_S0/r10,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r00__ch0,CPR_Dataset_S0/C02_S0/r00,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r00__ch1,CPR_Dataset_S0/C02_S0/r00,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r00__ch2,CPR_Dataset_S0/C02_S0/r00,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r01__ch0,CPR_Dataset_S0/C02_S0/r01,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r01__ch1,CPR_Dataset_S0/C02_S0/r01,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r01__ch2,CPR_Dataset_S0/C02_S0/r01,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r03__ch0,CPR_Dataset_S0/C02_S0/r03,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r03__ch1,CPR_Dataset_S0/C02_S0/r03,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r03__ch2,CPR_Dataset_S0/C02_S0/r03,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r04__ch0,CPR_Dataset_S0/C02_S0/r04,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r04__ch1,CPR_Dataset_S0/C02_S0/r04,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r04__ch2,CPR_Dataset_S0/C02_S0/r04,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r05__ch0,CPR_Dataset_S0/C02_S0/r05,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r05__ch1,CPR_Dataset_S0/C02_S0/r05,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r05__ch2,CPR_Dataset_S0/C02_S0/r05,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r08__ch0,CPR_Dataset_S0/C02_S0/r08,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r08__ch1,CPR_Dataset_S0/C02_S0/r08,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r08__ch2,CPR_Dataset_S0/C02_S0/r08,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r09__ch0,CPR_Dataset_S0/C02_S0/r09,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r09__ch1,CPR_Dataset_S0/C02_S0/r09,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r09__ch2,CPR_Dataset_S0/C02_S0/r09,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r10__ch0,CPR_Dataset_S0/C02_S0/r10,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r10__ch1,CPR_Dataset_S0/C02_S0/r10,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C02_S0__r10__ch2,CPR_Dataset_S0/C02_S0/r10,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r00__ch0,CPR_Dataset_S0/C03_S0/r00,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r00__ch1,CPR_Dataset_S0/C03_S0/r00,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r00__ch2,CPR_Dataset_S0/C03_S0/r00,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r01__ch0,CPR_Dataset_S0/C03_S0/r01,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r01__ch1,CPR_Dataset_S0/C03_S0/r01,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r01__ch2,CPR_Dataset_S0/C03_S0/r01,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r02__ch0,CPR_Dataset_S0/C03_S0/r02,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r02__ch1,CPR_Dataset_S0/C03_S0/r02,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r02__ch2,CPR_Dataset_S0/C03_S0/r02,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r04__ch0,CPR_Dataset_S0/C03_S0/r04,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r04__ch1,CPR_Dataset_S0/C03_S0/r04,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r04__ch2,CPR_Dataset_S0/C03_S0/r04,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r05__ch0,CPR_Dataset_S0/C03_S0/r05,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r05__ch1,CPR_Dataset_S0/C03_S0/r05,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r05__ch2,CPR_Dataset_S0/C03_S0/r05,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r06__ch0,CPR_Dataset_S0/C03_S0/r06,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r06__ch1,CPR_Dataset_S0/C03_S0/r06,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r06__ch2,CPR_Dataset_S0/C03_S0/r06,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r08__ch0,CPR_Dataset_S0/C03_S0/r08,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r08__ch1,CPR_Dataset_S0/C03_S0/r08,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r08__ch2,CPR_Dataset_S0/C03_S0/r08,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r09__ch0,CPR_Dataset_S0/C03_S0/r09,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r09__ch1,CPR_Dataset_S0/C03_S0/r09,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r09__ch2,CPR_Dataset_S0/C03_S0/r09,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r10__ch0,CPR_Dataset_S0/C03_S0/r10,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r10__ch1,CPR_Dataset_S0/C03_S0/r10,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C03_S0__r10__ch2,CPR_Dataset_S0/C03_S0/r10,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r00__ch0,CPR_Dataset_S0/C04_S0/r00,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r00__ch1,CPR_Dataset_S0/C04_S0/r00,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r00__ch2,CPR_Dataset_S0/C04_S0/r00,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r01__ch0,CPR_Dataset_S0/C04_S0/r01,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r01__ch1,CPR_Dataset_S0/C04_S0/r01,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r01__ch2,CPR_Dataset_S0/C04_S0/r01,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r03__ch0,CPR_Dataset_S0/C04_S0/r03,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r03__ch1,CPR_Dataset_S0/C04_S0/r03,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r03__ch2,CPR_Dataset_S0/C04_S0/r03,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r04__ch0,CPR_Dataset_S0/C04_S0/r04,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r04__ch1,CPR_Dataset_S0/C04_S0/r04,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r04__ch2,CPR_Dataset_S0/C04_S0/r04,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r05__ch0,CPR_Dataset_S0/C04_S0/r05,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r05__ch1,CPR_Dataset_S0/C04_S0/r05,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r05__ch2,CPR_Dataset_S0/C04_S0/r05,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r06__ch0,CPR_Dataset_S0/C04_S0/r06,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r06__ch1,CPR_Dataset_S0/C04_S0/r06,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r06__ch2,CPR_Dataset_S0/C04_S0/r06,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r08__ch0,CPR_Dataset_S0/C04_S0/r08,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r08__ch1,CPR_Dataset_S0/C04_S0/r08,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r08__ch2,CPR_Dataset_S0/C04_S0/r08,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r09__ch0,CPR_Dataset_S0/C04_S0/r09,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r09__ch1,CPR_Dataset_S0/C04_S0/r09,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r09__ch2,CPR_Dataset_S0/C04_S0/r09,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r10__ch0,CPR_Dataset_S0/C04_S0/r10,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r10__ch1,CPR_Dataset_S0/C04_S0/r10,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C04_S0__r10__ch2,CPR_Dataset_S0/C04_S0/r10,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r01__ch0,CPR_Dataset_S0/C05_S0/r01,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r01__ch1,CPR_Dataset_S0/C05_S0/r01,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r01__ch2,CPR_Dataset_S0/C05_S0/r01,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r03__ch0,CPR_Dataset_S0/C05_S0/r03,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r03__ch1,CPR_Dataset_S0/C05_S0/r03,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r03__ch2,CPR_Dataset_S0/C05_S0/r03,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r05__ch0,CPR_Dataset_S0/C05_S0/r05,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r05__ch1,CPR_Dataset_S0/C05_S0/r05,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r05__ch2,CPR_Dataset_S0/C05_S0/r05,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r06__ch0,CPR_Dataset_S0/C05_S0/r06,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r06__ch1,CPR_Dataset_S0/C05_S0/r06,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r06__ch2,CPR_Dataset_S0/C05_S0/r06,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r07__ch0,CPR_Dataset_S0/C05_S0/r07,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r07__ch1,CPR_Dataset_S0/C05_S0/r07,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r07__ch2,CPR_Dataset_S0/C05_S0/r07,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r08__ch0,CPR_Dataset_S0/C05_S0/r08,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r08__ch1,CPR_Dataset_S0/C05_S0/r08,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r08__ch2,CPR_Dataset_S0/C05_S0/r08,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r09__ch0,CPR_Dataset_S0/C05_S0/r09,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r09__ch1,CPR_Dataset_S0/C05_S0/r09,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r09__ch2,CPR_Dataset_S0/C05_S0/r09,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r10__ch0,CPR_Dataset_S0/C05_S0/r10,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r10__ch1,CPR_Dataset_S0/C05_S0/r10,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C05_S0__r10__ch2,CPR_Dataset_S0/C05_S0/r10,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r00__ch0,CPR_Dataset_S0/C06_S0/r00,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r00__ch1,CPR_Dataset_S0/C06_S0/r00,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r00__ch2,CPR_Dataset_S0/C06_S0/r00,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r01__ch0,CPR_Dataset_S0/C06_S0/r01,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r01__ch1,CPR_Dataset_S0/C06_S0/r01,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r01__ch2,CPR_Dataset_S0/C06_S0/r01,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r02__ch0,CPR_Dataset_S0/C06_S0/r02,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r02__ch1,CPR_Dataset_S0/C06_S0/r02,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r02__ch2,CPR_Dataset_S0/C06_S0/r02,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r03__ch0,CPR_Dataset_S0/C06_S0/r03,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r03__ch1,CPR_Dataset_S0/C06_S0/r03,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r03__ch2,CPR_Dataset_S0/C06_S0/r03,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r04__ch0,CPR_Dataset_S0/C06_S0/r04,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r04__ch1,CPR_Dataset_S0/C06_S0/r04,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r04__ch2,CPR_Dataset_S0/C06_S0/r04,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r05__ch0,CPR_Dataset_S0/C06_S0/r05,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r05__ch1,CPR_Dataset_S0/C06_S0/r05,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r05__ch2,CPR_Dataset_S0/C06_S0/r05,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r07__ch0,CPR_Dataset_S0/C06_S0/r07,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r07__ch1,CPR_Dataset_S0/C06_S0/r07,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r07__ch2,CPR_Dataset_S0/C06_S0/r07,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r08__ch0,CPR_Dataset_S0/C06_S0/r08,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r08__ch1,CPR_Dataset_S0/C06_S0/r08,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r08__ch2,CPR_Dataset_S0/C06_S0/r08,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r09__ch0,CPR_Dataset_S0/C06_S0/r09,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r09__ch1,CPR_Dataset_S0/C06_S0/r09,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C06_S0__r09__ch2,CPR_Dataset_S0/C06_S0/r09,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r01__ch0,CPR_Dataset_S0/C07_S0/r01,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r01__ch1,CPR_Dataset_S0/C07_S0/r01,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r01__ch2,CPR_Dataset_S0/C07_S0/r01,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r02__ch0,CPR_Dataset_S0/C07_S0/r02,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r02__ch1,CPR_Dataset_S0/C07_S0/r02,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r02__ch2,CPR_Dataset_S0/C07_S0/r02,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r03__ch0,CPR_Dataset_S0/C07_S0/r03,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r03__ch1,CPR_Dataset_S0/C07_S0/r03,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r03__ch2,CPR_Dataset_S0/C07_S0/r03,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r04__ch0,CPR_Dataset_S0/C07_S0/r04,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r04__ch1,CPR_Dataset_S0/C07_S0/r04,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r04__ch2,CPR_Dataset_S0/C07_S0/r04,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r05__ch0,CPR_Dataset_S0/C07_S0/r05,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r05__ch1,CPR_Dataset_S0/C07_S0/r05,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r05__ch2,CPR_Dataset_S0/C07_S0/r05,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r07__ch0,CPR_Dataset_S0/C07_S0/r07,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r07__ch1,CPR_Dataset_S0/C07_S0/r07,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r07__ch2,CPR_Dataset_S0/C07_S0/r07,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r08__ch0,CPR_Dataset_S0/C07_S0/r08,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r08__ch1,CPR_Dataset_S0/C07_S0/r08,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r08__ch2,CPR_Dataset_S0/C07_S0/r08,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r09__ch0,CPR_Dataset_S0/C07_S0/r09,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r09__ch1,CPR_Dataset_S0/C07_S0/r09,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C07_S0__r09__ch2,CPR_Dataset_S0/C07_S0/r09,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r00__ch0,CPR_Dataset_S0/C08_S0/r00,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r00__ch1,CPR_Dataset_S0/C08_S0/r00,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r00__ch2,CPR_Dataset_S0/C08_S0/r00,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r02__ch0,CPR_Dataset_S0/C08_S0/r02,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r02__ch1,CPR_Dataset_S0/C08_S0/r02,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r02__ch2,CPR_Dataset_S0/C08_S0/r02,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r03__ch0,CPR_Dataset_S0/C08_S0/r03,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r03__ch1,CPR_Dataset_S0/C08_S0/r03,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r03__ch2,CPR_Dataset_S0/C08_S0/r03,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r04__ch0,CPR_Dataset_S0/C08_S0/r04,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r04__ch1,CPR_Dataset_S0/C08_S0/r04,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r04__ch2,CPR_Dataset_S0/C08_S0/r04,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r05__ch0,CPR_Dataset_S0/C08_S0/r05,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r05__ch1,CPR_Dataset_S0/C08_S0/r05,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r05__ch2,CPR_Dataset_S0/C08_S0/r05,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r07__ch0,CPR_Dataset_S0/C08_S0/r07,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r07__ch1,CPR_Dataset_S0/C08_S0/r07,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r07__ch2,CPR_Dataset_S0/C08_S0/r07,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r08__ch0,CPR_Dataset_S0/C08_S0/r08,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r08__ch1,CPR_Dataset_S0/C08_S0/r08,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r08__ch2,CPR_Dataset_S0/C08_S0/r08,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r09__ch0,CPR_Dataset_S0/C08_S0/r09,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r09__ch1,CPR_Dataset_S0/C08_S0/r09,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r09__ch2,CPR_Dataset_S0/C08_S0/r09,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r10__ch0,CPR_Dataset_S0/C08_S0/r10,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r10__ch1,CPR_Dataset_S0/C08_S0/r10,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C08_S0__r10__ch2,CPR_Dataset_S0/C08_S0/r10,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r00__ch0,CPR_Dataset_S0/C09_S0/r00,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r00__ch1,CPR_Dataset_S0/C09_S0/r00,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r00__ch2,CPR_Dataset_S0/C09_S0/r00,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r01__ch0,CPR_Dataset_S0/C09_S0/r01,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r01__ch1,CPR_Dataset_S0/C09_S0/r01,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r01__ch2,CPR_Dataset_S0/C09_S0/r01,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r02__ch0,CPR_Dataset_S0/C09_S0/r02,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r02__ch1,CPR_Dataset_S0/C09_S0/r02,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r02__ch2,CPR_Dataset_S0/C09_S0/r02,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r04__ch0,CPR_Dataset_S0/C09_S0/r04,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r04__ch1,CPR_Dataset_S0/C09_S0/r04,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r04__ch2,CPR_Dataset_S0/C09_S0/r04,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r06__ch0,CPR_Dataset_S0/C09_S0/r06,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r06__ch1,CPR_Dataset_S0/C09_S0/r06,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r06__ch2,CPR_Dataset_S0/C09_S0/r06,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r07__ch0,CPR_Dataset_S0/C09_S0/r07,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r07__ch1,CPR_Dataset_S0/C09_S0/r07,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r07__ch2,CPR_Dataset_S0/C09_S0/r07,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r08__ch0,CPR_Dataset_S0/C09_S0/r08,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r08__ch1,CPR_Dataset_S0/C09_S0/r08,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r08__ch2,CPR_Dataset_S0/C09_S0/r08,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r09__ch0,CPR_Dataset_S0/C09_S0/r09,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r09__ch1,CPR_Dataset_S0/C09_S0/r09,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r09__ch2,CPR_Dataset_S0/C09_S0/r09,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r10__ch0,CPR_Dataset_S0/C09_S0/r10,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r10__ch1,CPR_Dataset_S0/C09_S0/r10,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C09_S0__r10__ch2,CPR_Dataset_S0/C09_S0/r10,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S0__C10_S0__r00__ch0,CPR_Dataset_S0/C10_S0/r00,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r00__ch1,CPR_Dataset_S0/C10_S0/r00,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r00__ch2,CPR_Dataset_S0/C10_S0/r00,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r01__ch0,CPR_Dataset_S0/C10_S0/r01,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r01__ch1,CPR_Dataset_S0/C10_S0/r01,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r01__ch2,CPR_Dataset_S0/C10_S0/r01,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r03__ch0,CPR_Dataset_S0/C10_S0/r03,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r03__ch1,CPR_Dataset_S0/C10_S0/r03,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r03__ch2,CPR_Dataset_S0/C10_S0/r03,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r04__ch0,CPR_Dataset_S0/C10_S0/r04,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r04__ch1,CPR_Dataset_S0/C10_S0/r04,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r04__ch2,CPR_Dataset_S0/C10_S0/r04,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r05__ch0,CPR_Dataset_S0/C10_S0/r05,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r05__ch1,CPR_Dataset_S0/C10_S0/r05,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r05__ch2,CPR_Dataset_S0/C10_S0/r05,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r07__ch0,CPR_Dataset_S0/C10_S0/r07,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r07__ch1,CPR_Dataset_S0/C10_S0/r07,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r07__ch2,CPR_Dataset_S0/C10_S0/r07,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r08__ch0,CPR_Dataset_S0/C10_S0/r08,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r08__ch1,CPR_Dataset_S0/C10_S0/r08,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r08__ch2,CPR_Dataset_S0/C10_S0/r08,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r09__ch0,CPR_Dataset_S0/C10_S0/r09,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r09__ch1,CPR_Dataset_S0/C10_S0/r09,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r09__ch2,CPR_Dataset_S0/C10_S0/r09,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r10__ch0,CPR_Dataset_S0/C10_S0/r10,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r10__ch1,CPR_Dataset_S0/C10_S0/r10,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C10_S0__r10__ch2,CPR_Dataset_S0/C10_S0/r10,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S0__C11_S0__r00__ch0,CPR_Dataset_S0/C11_S0/r00,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r00__ch1,CPR_Dataset_S0/C11_S0/r00,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r00__ch2,CPR_Dataset_S0/C11_S0/r00,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r01__ch0,CPR_Dataset_S0/C11_S0/r01,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r01__ch1,CPR_Dataset_S0/C11_S0/r01,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r01__ch2,CPR_Dataset_S0/C11_S0/r01,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r02__ch0,CPR_Dataset_S0/C11_S0/r02,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r02__ch1,CPR_Dataset_S0/C11_S0/r02,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r02__ch2,CPR_Dataset_S0/C11_S0/r02,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r03__ch0,CPR_Dataset_S0/C11_S0/r03,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r03__ch1,CPR_Dataset_S0/C11_S0/r03,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r03__ch2,CPR_Dataset_S0/C11_S0/r03,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r04__ch0,CPR_Dataset_S0/C11_S0/r04,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r04__ch1,CPR_Dataset_S0/C11_S0/r04,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r04__ch2,CPR_Dataset_S0/C11_S0/r04,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r05__ch0,CPR_Dataset_S0/C11_S0/r05,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r05__ch1,CPR_Dataset_S0/C11_S0/r05,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r05__ch2,CPR_Dataset_S0/C11_S0/r05,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r06__ch0,CPR_Dataset_S0/C11_S0/r06,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r06__ch1,CPR_Dataset_S0/C11_S0/r06,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r06__ch2,CPR_Dataset_S0/C11_S0/r06,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r07__ch0,CPR_Dataset_S0/C11_S0/r07,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r07__ch1,CPR_Dataset_S0/C11_S0/r07,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r07__ch2,CPR_Dataset_S0/C11_S0/r07,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r08__ch0,CPR_Dataset_S0/C11_S0/r08,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r08__ch1,CPR_Dataset_S0/C11_S0/r08,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r08__ch2,CPR_Dataset_S0/C11_S0/r08,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r09__ch0,CPR_Dataset_S0/C11_S0/r09,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r09__ch1,CPR_Dataset_S0/C11_S0/r09,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r09__ch2,CPR_Dataset_S0/C11_S0/r09,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r10__ch0,CPR_Dataset_S0/C11_S0/r10,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r10__ch1,CPR_Dataset_S0/C11_S0/r10,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C11_S0__r10__ch2,CPR_Dataset_S0/C11_S0/r10,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S0__C12_S0__r00__ch0,CPR_Dataset_S0/C12_S0/r00,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r00__ch1,CPR_Dataset_S0/C12_S0/r00,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r00__ch2,CPR_Dataset_S0/C12_S0/r00,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r01__ch0,CPR_Dataset_S0/C12_S0/r01,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r01__ch1,CPR_Dataset_S0/C12_S0/r01,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r01__ch2,CPR_Dataset_S0/C12_S0/r01,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r02__ch0,CPR_Dataset_S0/C12_S0/r02,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r02__ch1,CPR_Dataset_S0/C12_S0/r02,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r02__ch2,CPR_Dataset_S0/C12_S0/r02,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r04__ch0,CPR_Dataset_S0/C12_S0/r04,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r04__ch1,CPR_Dataset_S0/C12_S0/r04,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r04__ch2,CPR_Dataset_S0/C12_S0/r04,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r06__ch0,CPR_Dataset_S0/C12_S0/r06,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r06__ch1,CPR_Dataset_S0/C12_S0/r06,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r06__ch2,CPR_Dataset_S0/C12_S0/r06,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r08__ch0,CPR_Dataset_S0/C12_S0/r08,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r08__ch1,CPR_Dataset_S0/C12_S0/r08,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r08__ch2,CPR_Dataset_S0/C12_S0/r08,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r09__ch0,CPR_Dataset_S0/C12_S0/r09,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r09__ch1,CPR_Dataset_S0/C12_S0/r09,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r09__ch2,CPR_Dataset_S0/C12_S0/r09,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r10__ch0,CPR_Dataset_S0/C12_S0/r10,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r10__ch1,CPR_Dataset_S0/C12_S0/r10,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C12_S0__r10__ch2,CPR_Dataset_S0/C12_S0/r10,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S0__C13_S0__r00__ch0,CPR_Dataset_S0/C13_S0/r00,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r00__ch1,CPR_Dataset_S0/C13_S0/r00,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r00__ch2,CPR_Dataset_S0/C13_S0/r00,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r01__ch0,CPR_Dataset_S0/C13_S0/r01,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r01__ch1,CPR_Dataset_S0/C13_S0/r01,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r01__ch2,CPR_Dataset_S0/C13_S0/r01,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r03__ch0,CPR_Dataset_S0/C13_S0/r03,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r03__ch1,CPR_Dataset_S0/C13_S0/r03,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r03__ch2,CPR_Dataset_S0/C13_S0/r03,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r04__ch0,CPR_Dataset_S0/C13_S0/r04,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r04__ch1,CPR_Dataset_S0/C13_S0/r04,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r04__ch2,CPR_Dataset_S0/C13_S0/r04,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r05__ch0,CPR_Dataset_S0/C13_S0/r05,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r05__ch1,CPR_Dataset_S0/C13_S0/r05,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r05__ch2,CPR_Dataset_S0/C13_S0/r05,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r08__ch0,CPR_Dataset_S0/C13_S0/r08,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r08__ch1,CPR_Dataset_S0/C13_S0/r08,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r08__ch2,CPR_Dataset_S0/C13_S0/r08,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r09__ch0,CPR_Dataset_S0/C13_S0/r09,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r09__ch1,CPR_Dataset_S0/C13_S0/r09,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r09__ch2,CPR_Dataset_S0/C13_S0/r09,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r10__ch0,CPR_Dataset_S0/C13_S0/r10,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r10__ch1,CPR_Dataset_S0/C13_S0/r10,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C13_S0__r10__ch2,CPR_Dataset_S0/C13_S0/r10,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C00_S1__r00__ch0,CPR_Dataset_S1/C00_S1/r00,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r00__ch1,CPR_Dataset_S1/C00_S1/r00,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r00__ch2,CPR_Dataset_S1/C00_S1/r00,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r01__ch0,CPR_Dataset_S1/C00_S1/r01,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r01__ch1,CPR_Dataset_S1/C00_S1/r01,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r01__ch2,CPR_Dataset_S1/C00_S1/r01,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r02__ch0,CPR_Dataset_S1/C00_S1/r02,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r02__ch1,CPR_Dataset_S1/C00_S1/r02,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r02__ch2,CPR_Dataset_S1/C00_S1/r02,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r03__ch0,CPR_Dataset_S1/C00_S1/r03,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r03__ch1,CPR_Dataset_S1/C00_S1/r03,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r03__ch2,CPR_Dataset_S1/C00_S1/r03,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r04__ch0,CPR_Dataset_S1/C00_S1/r04,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r04__ch1,CPR_Dataset_S1/C00_S1/r04,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r04__ch2,CPR_Dataset_S1/C00_S1/r04,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r05__ch0,CPR_Dataset_S1/C00_S1/r05,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r05__ch1,CPR_Dataset_S1/C00_S1/r05,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r05__ch2,CPR_Dataset_S1/C00_S1/r05,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r06__ch0,CPR_Dataset_S1/C00_S1/r06,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r06__ch1,CPR_Dataset_S1/C00_S1/r06,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r06__ch2,CPR_Dataset_S1/C00_S1/r06,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r07__ch0,CPR_Dataset_S1/C00_S1/r07,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r07__ch1,CPR_Dataset_S1/C00_S1/r07,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r07__ch2,CPR_Dataset_S1/C00_S1/r07,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r08__ch0,CPR_Dataset_S1/C00_S1/r08,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r08__ch1,CPR_Dataset_S1/C00_S1/r08,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C00_S1__r08__ch2,CPR_Dataset_S1/C00_S1/r08,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r01__ch0,CPR_Dataset_S1/C01_S1/r01,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r01__ch1,CPR_Dataset_S1/C01_S1/r01,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r01__ch2,CPR_Dataset_S1/C01_S1/r01,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r02__ch0,CPR_Dataset_S1/C01_S1/r02,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r02__ch1,CPR_Dataset_S1/C01_S1/r02,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r02__ch2,CPR_Dataset_S1/C01_S1/r02,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r04__ch0,CPR_Dataset_S1/C01_S1/r04,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r04__ch1,CPR_Dataset_S1/C01_S1/r04,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r04__ch2,CPR_Dataset_S1/C01_S1/r04,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r05__ch0,CPR_Dataset_S1/C01_S1/r05,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r05__ch1,CPR_Dataset_S1/C01_S1/r05,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r05__ch2,CPR_Dataset_S1/C01_S1/r05,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r06__ch0,CPR_Dataset_S1/C01_S1/r06,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r06__ch1,CPR_Dataset_S1/C01_S1/r06,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r06__ch2,CPR_Dataset_S1/C01_S1/r06,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r09__ch0,CPR_Dataset_S1/C01_S1/r09,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r09__ch1,CPR_Dataset_S1/C01_S1/r09,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r09__ch2,CPR_Dataset_S1/C01_S1/r09,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r10__ch0,CPR_Dataset_S1/C01_S1/r10,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r10__ch1,CPR_Dataset_S1/C01_S1/r10,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C01_S1__r10__ch2,CPR_Dataset_S1/C01_S1/r10,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r01__ch0,CPR_Dataset_S1/C02_S1/r01,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r01__ch1,CPR_Dataset_S1/C02_S1/r01,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r01__ch2,CPR_Dataset_S1/C02_S1/r01,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r02__ch0,CPR_Dataset_S1/C02_S1/r02,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r02__ch1,CPR_Dataset_S1/C02_S1/r02,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r02__ch2,CPR_Dataset_S1/C02_S1/r02,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r04__ch0,CPR_Dataset_S1/C02_S1/r04,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r04__ch1,CPR_Dataset_S1/C02_S1/r04,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r04__ch2,CPR_Dataset_S1/C02_S1/r04,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r05__ch0,CPR_Dataset_S1/C02_S1/r05,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r05__ch1,CPR_Dataset_S1/C02_S1/r05,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r05__ch2,CPR_Dataset_S1/C02_S1/r05,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r06__ch0,CPR_Dataset_S1/C02_S1/r06,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r06__ch1,CPR_Dataset_S1/C02_S1/r06,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r06__ch2,CPR_Dataset_S1/C02_S1/r06,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r07__ch0,CPR_Dataset_S1/C02_S1/r07,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r07__ch1,CPR_Dataset_S1/C02_S1/r07,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r07__ch2,CPR_Dataset_S1/C02_S1/r07,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r08__ch0,CPR_Dataset_S1/C02_S1/r08,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r08__ch1,CPR_Dataset_S1/C02_S1/r08,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r08__ch2,CPR_Dataset_S1/C02_S1/r08,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r09__ch0,CPR_Dataset_S1/C02_S1/r09,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r09__ch1,CPR_Dataset_S1/C02_S1/r09,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r09__ch2,CPR_Dataset_S1/C02_S1/r09,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r10__ch0,CPR_Dataset_S1/C02_S1/r10,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r10__ch1,CPR_Dataset_S1/C02_S1/r10,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C02_S1__r10__ch2,CPR_Dataset_S1/C02_S1/r10,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r00__ch0,CPR_Dataset_S1/C03_S1/r00,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r00__ch1,CPR_Dataset_S1/C03_S1/r00,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r00__ch2,CPR_Dataset_S1/C03_S1/r00,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r01__ch0,CPR_Dataset_S1/C03_S1/r01,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r01__ch1,CPR_Dataset_S1/C03_S1/r01,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r01__ch2,CPR_Dataset_S1/C03_S1/r01,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r05__ch0,CPR_Dataset_S1/C03_S1/r05,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r05__ch1,CPR_Dataset_S1/C03_S1/r05,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r05__ch2,CPR_Dataset_S1/C03_S1/r05,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r06__ch0,CPR_Dataset_S1/C03_S1/r06,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r06__ch1,CPR_Dataset_S1/C03_S1/r06,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r06__ch2,CPR_Dataset_S1/C03_S1/r06,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r07__ch0,CPR_Dataset_S1/C03_S1/r07,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r07__ch1,CPR_Dataset_S1/C03_S1/r07,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r07__ch2,CPR_Dataset_S1/C03_S1/r07,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r08__ch0,CPR_Dataset_S1/C03_S1/r08,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r08__ch1,CPR_Dataset_S1/C03_S1/r08,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r08__ch2,CPR_Dataset_S1/C03_S1/r08,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r09__ch0,CPR_Dataset_S1/C03_S1/r09,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r09__ch1,CPR_Dataset_S1/C03_S1/r09,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r09__ch2,CPR_Dataset_S1/C03_S1/r09,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r10__ch0,CPR_Dataset_S1/C03_S1/r10,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r10__ch1,CPR_Dataset_S1/C03_S1/r10,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C03_S1__r10__ch2,CPR_Dataset_S1/C03_S1/r10,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r00__ch0,CPR_Dataset_S1/C04_S1/r00,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r00__ch1,CPR_Dataset_S1/C04_S1/r00,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r00__ch2,CPR_Dataset_S1/C04_S1/r00,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r01__ch0,CPR_Dataset_S1/C04_S1/r01,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r01__ch1,CPR_Dataset_S1/C04_S1/r01,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r01__ch2,CPR_Dataset_S1/C04_S1/r01,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r02__ch0,CPR_Dataset_S1/C04_S1/r02,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r02__ch1,CPR_Dataset_S1/C04_S1/r02,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r02__ch2,CPR_Dataset_S1/C04_S1/r02,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r03__ch0,CPR_Dataset_S1/C04_S1/r03,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r03__ch1,CPR_Dataset_S1/C04_S1/r03,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r03__ch2,CPR_Dataset_S1/C04_S1/r03,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r04__ch0,CPR_Dataset_S1/C04_S1/r04,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r04__ch1,CPR_Dataset_S1/C04_S1/r04,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r04__ch2,CPR_Dataset_S1/C04_S1/r04,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r06__ch0,CPR_Dataset_S1/C04_S1/r06,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r06__ch1,CPR_Dataset_S1/C04_S1/r06,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r06__ch2,CPR_Dataset_S1/C04_S1/r06,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r08__ch0,CPR_Dataset_S1/C04_S1/r08,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r08__ch1,CPR_Dataset_S1/C04_S1/r08,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r08__ch2,CPR_Dataset_S1/C04_S1/r08,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r10__ch0,CPR_Dataset_S1/C04_S1/r10,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r10__ch1,CPR_Dataset_S1/C04_S1/r10,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C04_S1__r10__ch2,CPR_Dataset_S1/C04_S1/r10,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r00__ch0,CPR_Dataset_S1/C05_S1/r00,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r00__ch1,CPR_Dataset_S1/C05_S1/r00,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r00__ch2,CPR_Dataset_S1/C05_S1/r00,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r01__ch0,CPR_Dataset_S1/C05_S1/r01,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r01__ch1,CPR_Dataset_S1/C05_S1/r01,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r01__ch2,CPR_Dataset_S1/C05_S1/r01,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r02__ch0,CPR_Dataset_S1/C05_S1/r02,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r02__ch1,CPR_Dataset_S1/C05_S1/r02,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r02__ch2,CPR_Dataset_S1/C05_S1/r02,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r04__ch0,CPR_Dataset_S1/C05_S1/r04,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r04__ch1,CPR_Dataset_S1/C05_S1/r04,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r04__ch2,CPR_Dataset_S1/C05_S1/r04,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r05__ch0,CPR_Dataset_S1/C05_S1/r05,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r05__ch1,CPR_Dataset_S1/C05_S1/r05,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r05__ch2,CPR_Dataset_S1/C05_S1/r05,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r06__ch0,CPR_Dataset_S1/C05_S1/r06,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r06__ch1,CPR_Dataset_S1/C05_S1/r06,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r06__ch2,CPR_Dataset_S1/C05_S1/r06,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r07__ch0,CPR_Dataset_S1/C05_S1/r07,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r07__ch1,CPR_Dataset_S1/C05_S1/r07,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r07__ch2,CPR_Dataset_S1/C05_S1/r07,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r08__ch0,CPR_Dataset_S1/C05_S1/r08,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r08__ch1,CPR_Dataset_S1/C05_S1/r08,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r08__ch2,CPR_Dataset_S1/C05_S1/r08,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r09__ch0,CPR_Dataset_S1/C05_S1/r09,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r09__ch1,CPR_Dataset_S1/C05_S1/r09,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r09__ch2,CPR_Dataset_S1/C05_S1/r09,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r10__ch0,CPR_Dataset_S1/C05_S1/r10,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r10__ch1,CPR_Dataset_S1/C05_S1/r10,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C05_S1__r10__ch2,CPR_Dataset_S1/C05_S1/r10,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r00__ch0,CPR_Dataset_S1/C06_S1/r00,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r00__ch1,CPR_Dataset_S1/C06_S1/r00,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r00__ch2,CPR_Dataset_S1/C06_S1/r00,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r02__ch0,CPR_Dataset_S1/C06_S1/r02,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r02__ch1,CPR_Dataset_S1/C06_S1/r02,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r02__ch2,CPR_Dataset_S1/C06_S1/r02,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r04__ch0,CPR_Dataset_S1/C06_S1/r04,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r04__ch1,CPR_Dataset_S1/C06_S1/r04,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r04__ch2,CPR_Dataset_S1/C06_S1/r04,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r05__ch0,CPR_Dataset_S1/C06_S1/r05,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r05__ch1,CPR_Dataset_S1/C06_S1/r05,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r05__ch2,CPR_Dataset_S1/C06_S1/r05,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r06__ch0,CPR_Dataset_S1/C06_S1/r06,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r06__ch1,CPR_Dataset_S1/C06_S1/r06,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r06__ch2,CPR_Dataset_S1/C06_S1/r06,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r07__ch0,CPR_Dataset_S1/C06_S1/r07,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r07__ch1,CPR_Dataset_S1/C06_S1/r07,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r07__ch2,CPR_Dataset_S1/C06_S1/r07,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r08__ch0,CPR_Dataset_S1/C06_S1/r08,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r08__ch1,CPR_Dataset_S1/C06_S1/r08,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r08__ch2,CPR_Dataset_S1/C06_S1/r08,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r09__ch0,CPR_Dataset_S1/C06_S1/r09,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r09__ch1,CPR_Dataset_S1/C06_S1/r09,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r09__ch2,CPR_Dataset_S1/C06_S1/r09,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r10__ch0,CPR_Dataset_S1/C06_S1/r10,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r10__ch1,CPR_Dataset_S1/C06_S1/r10,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C06_S1__r10__ch2,CPR_Dataset_S1/C06_S1/r10,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r00__ch0,CPR_Dataset_S1/C07_S1/r00,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r00__ch1,CPR_Dataset_S1/C07_S1/r00,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r00__ch2,CPR_Dataset_S1/C07_S1/r00,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r01__ch0,CPR_Dataset_S1/C07_S1/r01,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r01__ch1,CPR_Dataset_S1/C07_S1/r01,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r01__ch2,CPR_Dataset_S1/C07_S1/r01,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r02__ch0,CPR_Dataset_S1/C07_S1/r02,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r02__ch1,CPR_Dataset_S1/C07_S1/r02,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r02__ch2,CPR_Dataset_S1/C07_S1/r02,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r03__ch0,CPR_Dataset_S1/C07_S1/r03,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r03__ch1,CPR_Dataset_S1/C07_S1/r03,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r03__ch2,CPR_Dataset_S1/C07_S1/r03,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r04__ch0,CPR_Dataset_S1/C07_S1/r04,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r04__ch1,CPR_Dataset_S1/C07_S1/r04,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r04__ch2,CPR_Dataset_S1/C07_S1/r04,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r05__ch0,CPR_Dataset_S1/C07_S1/r05,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r05__ch1,CPR_Dataset_S1/C07_S1/r05,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r05__ch2,CPR_Dataset_S1/C07_S1/r05,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r06__ch0,CPR_Dataset_S1/C07_S1/r06,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r06__ch1,CPR_Dataset_S1/C07_S1/r06,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r06__ch2,CPR_Dataset_S1/C07_S1/r06,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r07__ch0,CPR_Dataset_S1/C07_S1/r07,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r07__ch1,CPR_Dataset_S1/C07_S1/r07,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r07__ch2,CPR_Dataset_S1/C07_S1/r07,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r08__ch0,CPR_Dataset_S1/C07_S1/r08,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r08__ch1,CPR_Dataset_S1/C07_S1/r08,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r08__ch2,CPR_Dataset_S1/C07_S1/r08,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r10__ch0,CPR_Dataset_S1/C07_S1/r10,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r10__ch1,CPR_Dataset_S1/C07_S1/r10,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C07_S1__r10__ch2,CPR_Dataset_S1/C07_S1/r10,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r01__ch0,CPR_Dataset_S1/C08_S1/r01,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r01__ch1,CPR_Dataset_S1/C08_S1/r01,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r01__ch2,CPR_Dataset_S1/C08_S1/r01,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r02__ch0,CPR_Dataset_S1/C08_S1/r02,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r02__ch1,CPR_Dataset_S1/C08_S1/r02,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r02__ch2,CPR_Dataset_S1/C08_S1/r02,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r03__ch0,CPR_Dataset_S1/C08_S1/r03,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r03__ch1,CPR_Dataset_S1/C08_S1/r03,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r03__ch2,CPR_Dataset_S1/C08_S1/r03,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r04__ch0,CPR_Dataset_S1/C08_S1/r04,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r04__ch1,CPR_Dataset_S1/C08_S1/r04,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r04__ch2,CPR_Dataset_S1/C08_S1/r04,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r06__ch0,CPR_Dataset_S1/C08_S1/r06,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r06__ch1,CPR_Dataset_S1/C08_S1/r06,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r06__ch2,CPR_Dataset_S1/C08_S1/r06,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r07__ch0,CPR_Dataset_S1/C08_S1/r07,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r07__ch1,CPR_Dataset_S1/C08_S1/r07,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r07__ch2,CPR_Dataset_S1/C08_S1/r07,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r09__ch0,CPR_Dataset_S1/C08_S1/r09,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r09__ch1,CPR_Dataset_S1/C08_S1/r09,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r09__ch2,CPR_Dataset_S1/C08_S1/r09,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r10__ch0,CPR_Dataset_S1/C08_S1/r10,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r10__ch1,CPR_Dataset_S1/C08_S1/r10,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C08_S1__r10__ch2,CPR_Dataset_S1/C08_S1/r10,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r01__ch0,CPR_Dataset_S1/C09_S1/r01,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r01__ch1,CPR_Dataset_S1/C09_S1/r01,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r01__ch2,CPR_Dataset_S1/C09_S1/r01,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r02__ch0,CPR_Dataset_S1/C09_S1/r02,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r02__ch1,CPR_Dataset_S1/C09_S1/r02,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r02__ch2,CPR_Dataset_S1/C09_S1/r02,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r03__ch0,CPR_Dataset_S1/C09_S1/r03,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r03__ch1,CPR_Dataset_S1/C09_S1/r03,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r03__ch2,CPR_Dataset_S1/C09_S1/r03,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r04__ch0,CPR_Dataset_S1/C09_S1/r04,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r04__ch1,CPR_Dataset_S1/C09_S1/r04,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r04__ch2,CPR_Dataset_S1/C09_S1/r04,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r05__ch0,CPR_Dataset_S1/C09_S1/r05,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r05__ch1,CPR_Dataset_S1/C09_S1/r05,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r05__ch2,CPR_Dataset_S1/C09_S1/r05,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r06__ch0,CPR_Dataset_S1/C09_S1/r06,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r06__ch1,CPR_Dataset_S1/C09_S1/r06,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r06__ch2,CPR_Dataset_S1/C09_S1/r06,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r07__ch0,CPR_Dataset_S1/C09_S1/r07,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r07__ch1,CPR_Dataset_S1/C09_S1/r07,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r07__ch2,CPR_Dataset_S1/C09_S1/r07,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r08__ch0,CPR_Dataset_S1/C09_S1/r08,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r08__ch1,CPR_Dataset_S1/C09_S1/r08,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r08__ch2,CPR_Dataset_S1/C09_S1/r08,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r10__ch0,CPR_Dataset_S1/C09_S1/r10,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r10__ch1,CPR_Dataset_S1/C09_S1/r10,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C09_S1__r10__ch2,CPR_Dataset_S1/C09_S1/r10,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+CPR_Dataset_S1__C10_S1__r00__ch0,CPR_Dataset_S1/C10_S1/r00,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r00__ch1,CPR_Dataset_S1/C10_S1/r00,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r00__ch2,CPR_Dataset_S1/C10_S1/r00,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r01__ch0,CPR_Dataset_S1/C10_S1/r01,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r01__ch1,CPR_Dataset_S1/C10_S1/r01,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r01__ch2,CPR_Dataset_S1/C10_S1/r01,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r02__ch0,CPR_Dataset_S1/C10_S1/r02,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r02__ch1,CPR_Dataset_S1/C10_S1/r02,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r02__ch2,CPR_Dataset_S1/C10_S1/r02,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r03__ch0,CPR_Dataset_S1/C10_S1/r03,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r03__ch1,CPR_Dataset_S1/C10_S1/r03,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r03__ch2,CPR_Dataset_S1/C10_S1/r03,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r04__ch0,CPR_Dataset_S1/C10_S1/r04,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r04__ch1,CPR_Dataset_S1/C10_S1/r04,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r04__ch2,CPR_Dataset_S1/C10_S1/r04,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r05__ch0,CPR_Dataset_S1/C10_S1/r05,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r05__ch1,CPR_Dataset_S1/C10_S1/r05,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r05__ch2,CPR_Dataset_S1/C10_S1/r05,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r06__ch0,CPR_Dataset_S1/C10_S1/r06,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r06__ch1,CPR_Dataset_S1/C10_S1/r06,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r06__ch2,CPR_Dataset_S1/C10_S1/r06,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r09__ch0,CPR_Dataset_S1/C10_S1/r09,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r09__ch1,CPR_Dataset_S1/C10_S1/r09,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r09__ch2,CPR_Dataset_S1/C10_S1/r09,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r10__ch0,CPR_Dataset_S1/C10_S1/r10,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r10__ch1,CPR_Dataset_S1/C10_S1/r10,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C10_S1__r10__ch2,CPR_Dataset_S1/C10_S1/r10,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+CPR_Dataset_S1__C11_S1__r00__ch0,CPR_Dataset_S1/C11_S1/r00,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r00__ch1,CPR_Dataset_S1/C11_S1/r00,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r00__ch2,CPR_Dataset_S1/C11_S1/r00,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r01__ch0,CPR_Dataset_S1/C11_S1/r01,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r01__ch1,CPR_Dataset_S1/C11_S1/r01,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r01__ch2,CPR_Dataset_S1/C11_S1/r01,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r02__ch0,CPR_Dataset_S1/C11_S1/r02,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r02__ch1,CPR_Dataset_S1/C11_S1/r02,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r02__ch2,CPR_Dataset_S1/C11_S1/r02,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r03__ch0,CPR_Dataset_S1/C11_S1/r03,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r03__ch1,CPR_Dataset_S1/C11_S1/r03,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r03__ch2,CPR_Dataset_S1/C11_S1/r03,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r06__ch0,CPR_Dataset_S1/C11_S1/r06,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r06__ch1,CPR_Dataset_S1/C11_S1/r06,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r06__ch2,CPR_Dataset_S1/C11_S1/r06,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r07__ch0,CPR_Dataset_S1/C11_S1/r07,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r07__ch1,CPR_Dataset_S1/C11_S1/r07,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r07__ch2,CPR_Dataset_S1/C11_S1/r07,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r09__ch0,CPR_Dataset_S1/C11_S1/r09,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r09__ch1,CPR_Dataset_S1/C11_S1/r09,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r09__ch2,CPR_Dataset_S1/C11_S1/r09,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r10__ch0,CPR_Dataset_S1/C11_S1/r10,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r10__ch1,CPR_Dataset_S1/C11_S1/r10,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C11_S1__r10__ch2,CPR_Dataset_S1/C11_S1/r10,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+CPR_Dataset_S1__C12_S1__r00__ch0,CPR_Dataset_S1/C12_S1/r00,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r00__ch1,CPR_Dataset_S1/C12_S1/r00,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r00__ch2,CPR_Dataset_S1/C12_S1/r00,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r01__ch0,CPR_Dataset_S1/C12_S1/r01,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r01__ch1,CPR_Dataset_S1/C12_S1/r01,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r01__ch2,CPR_Dataset_S1/C12_S1/r01,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r02__ch0,CPR_Dataset_S1/C12_S1/r02,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r02__ch1,CPR_Dataset_S1/C12_S1/r02,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r02__ch2,CPR_Dataset_S1/C12_S1/r02,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r03__ch0,CPR_Dataset_S1/C12_S1/r03,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r03__ch1,CPR_Dataset_S1/C12_S1/r03,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r03__ch2,CPR_Dataset_S1/C12_S1/r03,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r04__ch0,CPR_Dataset_S1/C12_S1/r04,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r04__ch1,CPR_Dataset_S1/C12_S1/r04,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r04__ch2,CPR_Dataset_S1/C12_S1/r04,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r05__ch0,CPR_Dataset_S1/C12_S1/r05,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r05__ch1,CPR_Dataset_S1/C12_S1/r05,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r05__ch2,CPR_Dataset_S1/C12_S1/r05,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r06__ch0,CPR_Dataset_S1/C12_S1/r06,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r06__ch1,CPR_Dataset_S1/C12_S1/r06,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r06__ch2,CPR_Dataset_S1/C12_S1/r06,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r07__ch0,CPR_Dataset_S1/C12_S1/r07,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r07__ch1,CPR_Dataset_S1/C12_S1/r07,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r07__ch2,CPR_Dataset_S1/C12_S1/r07,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r09__ch0,CPR_Dataset_S1/C12_S1/r09,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r09__ch1,CPR_Dataset_S1/C12_S1/r09,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r09__ch2,CPR_Dataset_S1/C12_S1/r09,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r10__ch0,CPR_Dataset_S1/C12_S1/r10,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r10__ch1,CPR_Dataset_S1/C12_S1/r10,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C12_S1__r10__ch2,CPR_Dataset_S1/C12_S1/r10,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+CPR_Dataset_S1__C13_S1__r00__ch0,CPR_Dataset_S1/C13_S1/r00,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r00__ch1,CPR_Dataset_S1/C13_S1/r00,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r00__ch2,CPR_Dataset_S1/C13_S1/r00,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r01__ch0,CPR_Dataset_S1/C13_S1/r01,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r01__ch1,CPR_Dataset_S1/C13_S1/r01,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r01__ch2,CPR_Dataset_S1/C13_S1/r01,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r02__ch0,CPR_Dataset_S1/C13_S1/r02,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r02__ch1,CPR_Dataset_S1/C13_S1/r02,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r02__ch2,CPR_Dataset_S1/C13_S1/r02,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r03__ch0,CPR_Dataset_S1/C13_S1/r03,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r03__ch1,CPR_Dataset_S1/C13_S1/r03,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r03__ch2,CPR_Dataset_S1/C13_S1/r03,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r04__ch0,CPR_Dataset_S1/C13_S1/r04,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r04__ch1,CPR_Dataset_S1/C13_S1/r04,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r04__ch2,CPR_Dataset_S1/C13_S1/r04,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r06__ch0,CPR_Dataset_S1/C13_S1/r06,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r06__ch1,CPR_Dataset_S1/C13_S1/r06,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r06__ch2,CPR_Dataset_S1/C13_S1/r06,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r07__ch0,CPR_Dataset_S1/C13_S1/r07,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r07__ch1,CPR_Dataset_S1/C13_S1/r07,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r07__ch2,CPR_Dataset_S1/C13_S1/r07,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r09__ch0,CPR_Dataset_S1/C13_S1/r09,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r09__ch1,CPR_Dataset_S1/C13_S1/r09,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r09__ch2,CPR_Dataset_S1/C13_S1/r09,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r10__ch0,CPR_Dataset_S1/C13_S1/r10,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r10__ch1,CPR_Dataset_S1/C13_S1/r10,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S1__C13_S1__r10__ch2,CPR_Dataset_S1/C13_S1/r10,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+SupC14_Dataset__SupC00__r00__ch0,SupC14_Dataset/SupC00/r00,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC00__r00__ch1,SupC14_Dataset/SupC00/r00,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC00__r00__ch2,SupC14_Dataset/SupC00/r00,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC00__r01__ch0,SupC14_Dataset/SupC00/r01,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC00__r01__ch1,SupC14_Dataset/SupC00/r01,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC00__r01__ch2,SupC14_Dataset/SupC00/r01,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC01__r00__ch0,SupC14_Dataset/SupC01/r00,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC01__r00__ch1,SupC14_Dataset/SupC01/r00,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC01__r00__ch2,SupC14_Dataset/SupC01/r00,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC01__r01__ch0,SupC14_Dataset/SupC01/r01,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC01__r01__ch1,SupC14_Dataset/SupC01/r01,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC01__r01__ch2,SupC14_Dataset/SupC01/r01,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC02__r00__ch0,SupC14_Dataset/SupC02/r00,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC02__r00__ch1,SupC14_Dataset/SupC02/r00,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC02__r00__ch2,SupC14_Dataset/SupC02/r00,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC02__r01__ch0,SupC14_Dataset/SupC02/r01,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC02__r01__ch1,SupC14_Dataset/SupC02/r01,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC02__r01__ch2,SupC14_Dataset/SupC02/r01,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC03__r00__ch0,SupC14_Dataset/SupC03/r00,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC03__r00__ch1,SupC14_Dataset/SupC03/r00,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC03__r00__ch2,SupC14_Dataset/SupC03/r00,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC03__r01__ch0,SupC14_Dataset/SupC03/r01,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC03__r01__ch1,SupC14_Dataset/SupC03/r01,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC03__r01__ch2,SupC14_Dataset/SupC03/r01,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC04__r00__ch0,SupC14_Dataset/SupC04/r00,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC04__r00__ch1,SupC14_Dataset/SupC04/r00,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC04__r00__ch2,SupC14_Dataset/SupC04/r00,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC04__r01__ch0,SupC14_Dataset/SupC04/r01,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC04__r01__ch1,SupC14_Dataset/SupC04/r01,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC04__r01__ch2,SupC14_Dataset/SupC04/r01,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC05__r00__ch0,SupC14_Dataset/SupC05/r00,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC05__r00__ch1,SupC14_Dataset/SupC05/r00,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC05__r00__ch2,SupC14_Dataset/SupC05/r00,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC06__r01__ch0,SupC14_Dataset/SupC06/r01,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC06__r01__ch1,SupC14_Dataset/SupC06/r01,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC06__r01__ch2,SupC14_Dataset/SupC06/r01,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,train
+SupC14_Dataset__SupC07__r01__ch0,SupC14_Dataset/SupC07/r01,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+SupC14_Dataset__SupC07__r01__ch1,SupC14_Dataset/SupC07/r01,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+SupC14_Dataset__SupC07__r01__ch2,SupC14_Dataset/SupC07/r01,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,train
+SupC14_Dataset__SupC08__r00__ch0,SupC14_Dataset/SupC08/r00,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+SupC14_Dataset__SupC08__r00__ch1,SupC14_Dataset/SupC08/r00,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+SupC14_Dataset__SupC08__r00__ch2,SupC14_Dataset/SupC08/r00,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+SupC14_Dataset__SupC08__r01__ch0,SupC14_Dataset/SupC08/r01,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+SupC14_Dataset__SupC08__r01__ch1,SupC14_Dataset/SupC08/r01,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+SupC14_Dataset__SupC08__r01__ch2,SupC14_Dataset/SupC08/r01,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,train
+SupC14_Dataset__SupC09__r00__ch0,SupC14_Dataset/SupC09/r00,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+SupC14_Dataset__SupC09__r00__ch1,SupC14_Dataset/SupC09/r00,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+SupC14_Dataset__SupC09__r00__ch2,SupC14_Dataset/SupC09/r00,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+SupC14_Dataset__SupC09__r01__ch0,SupC14_Dataset/SupC09/r01,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+SupC14_Dataset__SupC09__r01__ch1,SupC14_Dataset/SupC09/r01,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+SupC14_Dataset__SupC09__r01__ch2,SupC14_Dataset/SupC09/r01,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,train
+SupC14_Dataset__SupC10__r00__ch0,SupC14_Dataset/SupC10/r00,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+SupC14_Dataset__SupC10__r00__ch1,SupC14_Dataset/SupC10/r00,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+SupC14_Dataset__SupC10__r00__ch2,SupC14_Dataset/SupC10/r00,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,train
+SupC14_Dataset__SupC11__r00__ch0,SupC14_Dataset/SupC11/r00,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+SupC14_Dataset__SupC11__r00__ch1,SupC14_Dataset/SupC11/r00,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+SupC14_Dataset__SupC11__r00__ch2,SupC14_Dataset/SupC11/r00,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,train
+SupC14_Dataset__SupC12__r00__ch0,SupC14_Dataset/SupC12/r00,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+SupC14_Dataset__SupC12__r00__ch1,SupC14_Dataset/SupC12/r00,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+SupC14_Dataset__SupC12__r00__ch2,SupC14_Dataset/SupC12/r00,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,train
+SupC14_Dataset__SupC13__r00__ch0,SupC14_Dataset/SupC13/r00,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+SupC14_Dataset__SupC13__r00__ch1,SupC14_Dataset/SupC13/r00,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+SupC14_Dataset__SupC13__r00__ch2,SupC14_Dataset/SupC13/r00,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+SupC14_Dataset__SupC13__r01__ch0,SupC14_Dataset/SupC13/r01,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+SupC14_Dataset__SupC13__r01__ch1,SupC14_Dataset/SupC13/r01,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+SupC14_Dataset__SupC13__r01__ch2,SupC14_Dataset/SupC13/r01,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,train
+CPR_Dataset_S0__C00_S0__r01__ch0,CPR_Dataset_S0/C00_S0/r01,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r01__ch1,CPR_Dataset_S0/C00_S0/r01,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r01__ch2,CPR_Dataset_S0/C00_S0/r01,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r02__ch0,CPR_Dataset_S0/C00_S0/r02,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r02__ch1,CPR_Dataset_S0/C00_S0/r02,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r02__ch2,CPR_Dataset_S0/C00_S0/r02,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r07__ch0,CPR_Dataset_S0/C00_S0/r07,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r07__ch1,CPR_Dataset_S0/C00_S0/r07,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C00_S0__r07__ch2,CPR_Dataset_S0/C00_S0/r07,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C01_S0__r02__ch0,CPR_Dataset_S0/C01_S0/r02,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C01_S0__r02__ch1,CPR_Dataset_S0/C01_S0/r02,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C01_S0__r02__ch2,CPR_Dataset_S0/C01_S0/r02,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r02__ch0,CPR_Dataset_S0/C02_S0/r02,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r02__ch1,CPR_Dataset_S0/C02_S0/r02,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r02__ch2,CPR_Dataset_S0/C02_S0/r02,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r06__ch0,CPR_Dataset_S0/C02_S0/r06,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r06__ch1,CPR_Dataset_S0/C02_S0/r06,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r06__ch2,CPR_Dataset_S0/C02_S0/r06,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r07__ch0,CPR_Dataset_S0/C02_S0/r07,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r07__ch1,CPR_Dataset_S0/C02_S0/r07,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C02_S0__r07__ch2,CPR_Dataset_S0/C02_S0/r07,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C03_S0__r03__ch0,CPR_Dataset_S0/C03_S0/r03,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C03_S0__r03__ch1,CPR_Dataset_S0/C03_S0/r03,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C03_S0__r03__ch2,CPR_Dataset_S0/C03_S0/r03,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C03_S0__r07__ch0,CPR_Dataset_S0/C03_S0/r07,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C03_S0__r07__ch1,CPR_Dataset_S0/C03_S0/r07,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C03_S0__r07__ch2,CPR_Dataset_S0/C03_S0/r07,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C04_S0__r02__ch0,CPR_Dataset_S0/C04_S0/r02,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C04_S0__r02__ch1,CPR_Dataset_S0/C04_S0/r02,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C04_S0__r02__ch2,CPR_Dataset_S0/C04_S0/r02,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C04_S0__r07__ch0,CPR_Dataset_S0/C04_S0/r07,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C04_S0__r07__ch1,CPR_Dataset_S0/C04_S0/r07,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C04_S0__r07__ch2,CPR_Dataset_S0/C04_S0/r07,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r00__ch0,CPR_Dataset_S0/C05_S0/r00,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r00__ch1,CPR_Dataset_S0/C05_S0/r00,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r00__ch2,CPR_Dataset_S0/C05_S0/r00,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r02__ch0,CPR_Dataset_S0/C05_S0/r02,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r02__ch1,CPR_Dataset_S0/C05_S0/r02,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r02__ch2,CPR_Dataset_S0/C05_S0/r02,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r04__ch0,CPR_Dataset_S0/C05_S0/r04,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r04__ch1,CPR_Dataset_S0/C05_S0/r04,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C05_S0__r04__ch2,CPR_Dataset_S0/C05_S0/r04,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C06_S0__r06__ch0,CPR_Dataset_S0/C06_S0/r06,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C06_S0__r06__ch1,CPR_Dataset_S0/C06_S0/r06,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C06_S0__r06__ch2,CPR_Dataset_S0/C06_S0/r06,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C06_S0__r10__ch0,CPR_Dataset_S0/C06_S0/r10,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C06_S0__r10__ch1,CPR_Dataset_S0/C06_S0/r10,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C06_S0__r10__ch2,CPR_Dataset_S0/C06_S0/r10,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r00__ch0,CPR_Dataset_S0/C07_S0/r00,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r00__ch1,CPR_Dataset_S0/C07_S0/r00,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r00__ch2,CPR_Dataset_S0/C07_S0/r00,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r06__ch0,CPR_Dataset_S0/C07_S0/r06,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r06__ch1,CPR_Dataset_S0/C07_S0/r06,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r06__ch2,CPR_Dataset_S0/C07_S0/r06,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r10__ch0,CPR_Dataset_S0/C07_S0/r10,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r10__ch1,CPR_Dataset_S0/C07_S0/r10,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C07_S0__r10__ch2,CPR_Dataset_S0/C07_S0/r10,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S0__C08_S0__r01__ch0,CPR_Dataset_S0/C08_S0/r01,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S0__C08_S0__r01__ch1,CPR_Dataset_S0/C08_S0/r01,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S0__C08_S0__r01__ch2,CPR_Dataset_S0/C08_S0/r01,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S0__C08_S0__r06__ch0,CPR_Dataset_S0/C08_S0/r06,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S0__C08_S0__r06__ch1,CPR_Dataset_S0/C08_S0/r06,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S0__C08_S0__r06__ch2,CPR_Dataset_S0/C08_S0/r06,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S0__C09_S0__r03__ch0,CPR_Dataset_S0/C09_S0/r03,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S0__C09_S0__r03__ch1,CPR_Dataset_S0/C09_S0/r03,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S0__C09_S0__r03__ch2,CPR_Dataset_S0/C09_S0/r03,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S0__C09_S0__r05__ch0,CPR_Dataset_S0/C09_S0/r05,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S0__C09_S0__r05__ch1,CPR_Dataset_S0/C09_S0/r05,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S0__C09_S0__r05__ch2,CPR_Dataset_S0/C09_S0/r05,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S0__C10_S0__r02__ch0,CPR_Dataset_S0/C10_S0/r02,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S0__C10_S0__r02__ch1,CPR_Dataset_S0/C10_S0/r02,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S0__C10_S0__r02__ch2,CPR_Dataset_S0/C10_S0/r02,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S0__C10_S0__r06__ch0,CPR_Dataset_S0/C10_S0/r06,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S0__C10_S0__r06__ch1,CPR_Dataset_S0/C10_S0/r06,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S0__C10_S0__r06__ch2,CPR_Dataset_S0/C10_S0/r06,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S0__C12_S0__r03__ch0,CPR_Dataset_S0/C12_S0/r03,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r03__ch1,CPR_Dataset_S0/C12_S0/r03,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r03__ch2,CPR_Dataset_S0/C12_S0/r03,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r05__ch0,CPR_Dataset_S0/C12_S0/r05,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r05__ch1,CPR_Dataset_S0/C12_S0/r05,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r05__ch2,CPR_Dataset_S0/C12_S0/r05,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r07__ch0,CPR_Dataset_S0/C12_S0/r07,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r07__ch1,CPR_Dataset_S0/C12_S0/r07,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C12_S0__r07__ch2,CPR_Dataset_S0/C12_S0/r07,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S0__C13_S0__r02__ch0,CPR_Dataset_S0/C13_S0/r02,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r02__ch1,CPR_Dataset_S0/C13_S0/r02,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r02__ch2,CPR_Dataset_S0/C13_S0/r02,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r06__ch0,CPR_Dataset_S0/C13_S0/r06,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r06__ch1,CPR_Dataset_S0/C13_S0/r06,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r06__ch2,CPR_Dataset_S0/C13_S0/r06,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r07__ch0,CPR_Dataset_S0/C13_S0/r07,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r07__ch1,CPR_Dataset_S0/C13_S0/r07,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S0__C13_S0__r07__ch2,CPR_Dataset_S0/C13_S0/r07,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S1__C00_S1__r09__ch0,CPR_Dataset_S1/C00_S1/r09,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C00_S1__r09__ch1,CPR_Dataset_S1/C00_S1/r09,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C00_S1__r09__ch2,CPR_Dataset_S1/C00_S1/r09,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C00_S1__r10__ch0,CPR_Dataset_S1/C00_S1/r10,ch0,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C00_S1__r10__ch1,CPR_Dataset_S1/C00_S1/r10,ch1,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C00_S1__r10__ch2,CPR_Dataset_S1/C00_S1/r10,ch2,0,Correct,0,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r00__ch0,CPR_Dataset_S1/C01_S1/r00,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r00__ch1,CPR_Dataset_S1/C01_S1/r00,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r00__ch2,CPR_Dataset_S1/C01_S1/r00,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r03__ch0,CPR_Dataset_S1/C01_S1/r03,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r03__ch1,CPR_Dataset_S1/C01_S1/r03,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r03__ch2,CPR_Dataset_S1/C01_S1/r03,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r07__ch0,CPR_Dataset_S1/C01_S1/r07,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r07__ch1,CPR_Dataset_S1/C01_S1/r07,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r07__ch2,CPR_Dataset_S1/C01_S1/r07,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r08__ch0,CPR_Dataset_S1/C01_S1/r08,ch0,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r08__ch1,CPR_Dataset_S1/C01_S1/r08,ch1,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C01_S1__r08__ch2,CPR_Dataset_S1/C01_S1/r08,ch2,1,Overlap Hands,1,0,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C02_S1__r00__ch0,CPR_Dataset_S1/C02_S1/r00,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C02_S1__r00__ch1,CPR_Dataset_S1/C02_S1/r00,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C02_S1__r00__ch2,CPR_Dataset_S1/C02_S1/r00,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C02_S1__r03__ch0,CPR_Dataset_S1/C02_S1/r03,ch0,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C02_S1__r03__ch1,CPR_Dataset_S1/C02_S1/r03,ch1,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C02_S1__r03__ch2,CPR_Dataset_S1/C02_S1/r03,ch2,2,Clenching Hands,0,1,0,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r02__ch0,CPR_Dataset_S1/C03_S1/r02,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r02__ch1,CPR_Dataset_S1/C03_S1/r02,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r02__ch2,CPR_Dataset_S1/C03_S1/r02,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r03__ch0,CPR_Dataset_S1/C03_S1/r03,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r03__ch1,CPR_Dataset_S1/C03_S1/r03,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r03__ch2,CPR_Dataset_S1/C03_S1/r03,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r04__ch0,CPR_Dataset_S1/C03_S1/r04,ch0,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r04__ch1,CPR_Dataset_S1/C03_S1/r04,ch1,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C03_S1__r04__ch2,CPR_Dataset_S1/C03_S1/r04,ch2,3,Single Hand,0,0,1,0,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r05__ch0,CPR_Dataset_S1/C04_S1/r05,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r05__ch1,CPR_Dataset_S1/C04_S1/r05,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r05__ch2,CPR_Dataset_S1/C04_S1/r05,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r07__ch0,CPR_Dataset_S1/C04_S1/r07,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r07__ch1,CPR_Dataset_S1/C04_S1/r07,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r07__ch2,CPR_Dataset_S1/C04_S1/r07,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r09__ch0,CPR_Dataset_S1/C04_S1/r09,ch0,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r09__ch1,CPR_Dataset_S1/C04_S1/r09,ch1,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C04_S1__r09__ch2,CPR_Dataset_S1/C04_S1/r09,ch2,4,Bending Arms,0,0,0,1,0,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C05_S1__r03__ch0,CPR_Dataset_S1/C05_S1/r03,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C05_S1__r03__ch1,CPR_Dataset_S1/C05_S1/r03,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C05_S1__r03__ch2,CPR_Dataset_S1/C05_S1/r03,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C06_S1__r01__ch0,CPR_Dataset_S1/C06_S1/r01,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C06_S1__r01__ch1,CPR_Dataset_S1/C06_S1/r01,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C06_S1__r01__ch2,CPR_Dataset_S1/C06_S1/r01,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C06_S1__r03__ch0,CPR_Dataset_S1/C06_S1/r03,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C06_S1__r03__ch1,CPR_Dataset_S1/C06_S1/r03,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C06_S1__r03__ch2,CPR_Dataset_S1/C06_S1/r03,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+CPR_Dataset_S1__C07_S1__r09__ch0,CPR_Dataset_S1/C07_S1/r09,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S1__C07_S1__r09__ch1,CPR_Dataset_S1/C07_S1/r09,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S1__C07_S1__r09__ch2,CPR_Dataset_S1/C07_S1/r09,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r00__ch0,CPR_Dataset_S1/C08_S1/r00,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r00__ch1,CPR_Dataset_S1/C08_S1/r00,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r00__ch2,CPR_Dataset_S1/C08_S1/r00,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r05__ch0,CPR_Dataset_S1/C08_S1/r05,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r05__ch1,CPR_Dataset_S1/C08_S1/r05,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r05__ch2,CPR_Dataset_S1/C08_S1/r05,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r08__ch0,CPR_Dataset_S1/C08_S1/r08,ch0,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r08__ch1,CPR_Dataset_S1/C08_S1/r08,ch1,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C08_S1__r08__ch2,CPR_Dataset_S1/C08_S1/r08,ch2,8,Standing,0,0,0,0,0,0,0,1,0,0,0,0,0,val
+CPR_Dataset_S1__C09_S1__r00__ch0,CPR_Dataset_S1/C09_S1/r00,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S1__C09_S1__r00__ch1,CPR_Dataset_S1/C09_S1/r00,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S1__C09_S1__r00__ch2,CPR_Dataset_S1/C09_S1/r00,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S1__C09_S1__r09__ch0,CPR_Dataset_S1/C09_S1/r09,ch0,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S1__C09_S1__r09__ch1,CPR_Dataset_S1/C09_S1/r09,ch1,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S1__C09_S1__r09__ch2,CPR_Dataset_S1/C09_S1/r09,ch2,9,Wrong Position,0,0,0,0,0,0,0,0,1,0,0,0,0,val
+CPR_Dataset_S1__C10_S1__r07__ch0,CPR_Dataset_S1/C10_S1/r07,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S1__C10_S1__r07__ch1,CPR_Dataset_S1/C10_S1/r07,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S1__C10_S1__r07__ch2,CPR_Dataset_S1/C10_S1/r07,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S1__C10_S1__r08__ch0,CPR_Dataset_S1/C10_S1/r08,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S1__C10_S1__r08__ch1,CPR_Dataset_S1/C10_S1/r08,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S1__C10_S1__r08__ch2,CPR_Dataset_S1/C10_S1/r08,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+CPR_Dataset_S1__C11_S1__r04__ch0,CPR_Dataset_S1/C11_S1/r04,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r04__ch1,CPR_Dataset_S1/C11_S1/r04,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r04__ch2,CPR_Dataset_S1/C11_S1/r04,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r05__ch0,CPR_Dataset_S1/C11_S1/r05,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r05__ch1,CPR_Dataset_S1/C11_S1/r05,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r05__ch2,CPR_Dataset_S1/C11_S1/r05,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r08__ch0,CPR_Dataset_S1/C11_S1/r08,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r08__ch1,CPR_Dataset_S1/C11_S1/r08,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C11_S1__r08__ch2,CPR_Dataset_S1/C11_S1/r08,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+CPR_Dataset_S1__C12_S1__r08__ch0,CPR_Dataset_S1/C12_S1/r08,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S1__C12_S1__r08__ch1,CPR_Dataset_S1/C12_S1/r08,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S1__C12_S1__r08__ch2,CPR_Dataset_S1/C12_S1/r08,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+CPR_Dataset_S1__C13_S1__r05__ch0,CPR_Dataset_S1/C13_S1/r05,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S1__C13_S1__r05__ch1,CPR_Dataset_S1/C13_S1/r05,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S1__C13_S1__r05__ch2,CPR_Dataset_S1/C13_S1/r05,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S1__C13_S1__r08__ch0,CPR_Dataset_S1/C13_S1/r08,ch0,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S1__C13_S1__r08__ch1,CPR_Dataset_S1/C13_S1/r08,ch1,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+CPR_Dataset_S1__C13_S1__r08__ch2,CPR_Dataset_S1/C13_S1/r08,ch2,13,Random Position Pressing,0,0,0,0,0,0,0,0,0,0,0,0,1,val
+SupC14_Dataset__SupC05__r01__ch0,SupC14_Dataset/SupC05/r01,ch0,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+SupC14_Dataset__SupC05__r01__ch1,SupC14_Dataset/SupC05/r01,ch1,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+SupC14_Dataset__SupC05__r01__ch2,SupC14_Dataset/SupC05/r01,ch2,5,Tilting Arms,0,0,0,0,1,0,0,0,0,0,0,0,0,val
+SupC14_Dataset__SupC06__r00__ch0,SupC14_Dataset/SupC06/r00,ch0,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+SupC14_Dataset__SupC06__r00__ch1,SupC14_Dataset/SupC06/r00,ch1,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+SupC14_Dataset__SupC06__r00__ch2,SupC14_Dataset/SupC06/r00,ch2,6,Jump Pressing,0,0,0,0,0,1,0,0,0,0,0,0,0,val
+SupC14_Dataset__SupC07__r00__ch0,SupC14_Dataset/SupC07/r00,ch0,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+SupC14_Dataset__SupC07__r00__ch1,SupC14_Dataset/SupC07/r00,ch1,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+SupC14_Dataset__SupC07__r00__ch2,SupC14_Dataset/SupC07/r00,ch2,7,Squatting,0,0,0,0,0,0,1,0,0,0,0,0,0,val
+SupC14_Dataset__SupC10__r01__ch0,SupC14_Dataset/SupC10/r01,ch0,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+SupC14_Dataset__SupC10__r01__ch1,SupC14_Dataset/SupC10/r01,ch1,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+SupC14_Dataset__SupC10__r01__ch2,SupC14_Dataset/SupC10/r01,ch2,10,Insufficient Pressing,0,0,0,0,0,0,0,0,0,1,0,0,0,val
+SupC14_Dataset__SupC11__r01__ch0,SupC14_Dataset/SupC11/r01,ch0,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+SupC14_Dataset__SupC11__r01__ch1,SupC14_Dataset/SupC11/r01,ch1,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+SupC14_Dataset__SupC11__r01__ch2,SupC14_Dataset/SupC11/r01,ch2,11,Slow Frequency,0,0,0,0,0,0,0,0,0,0,1,0,0,val
+SupC14_Dataset__SupC12__r01__ch0,SupC14_Dataset/SupC12/r01,ch0,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+SupC14_Dataset__SupC12__r01__ch1,SupC14_Dataset/SupC12/r01,ch1,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val
+SupC14_Dataset__SupC12__r01__ch2,SupC14_Dataset/SupC12/r01,ch2,12,Excessive Pressing,0,0,0,0,0,0,0,0,0,0,0,1,0,val

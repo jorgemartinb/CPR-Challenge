@@ -1,0 +1,55 @@
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Datasets and video files
+data/
+dataset/
+datasets/
+*.mp4
+*.avi
+*.mov
+
+# Extracted features and large intermediate files
+results/flow_features/
+results/optical_flow/
+results/pose/
+results/pose_all/
+results/pose_test/
+*.npy
+*.npz
+*.pkl
+
+# Logs
+logs/
+*.log
+*.o[0-9]*
+
+# Submissions and generated predictions
+submissions/
+results/validation_predictions*.csv
+
+# External repositories
+external/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SCC scripts
+*_job.sh
+check_gpu_job.sh
+gpu_test.sh
